@@ -97,7 +97,7 @@ The tests need the database from `docker compose up -d` and `DATABASE_URL`
 
 pouw-deploy runs the image `ghcr.io/pouw-zk/pouw-indexer` (published from
 `main` by `docker.yml`) as the service `indexer`, with `NODE_URL=http://node-1:8000`
-and the events of node-1..3. To run the whole devnet (3 nodes, indexer, Hasura,
+and the events of node-1..5. To run the whole devnet (5 nodes, indexer, Hasura,
 explorer, Grafana) with your local changes, clone pouw-deploy next to this
 repository and run `make dev` there. `make test` there also runs `e2e/run.sh`
 of this repository against the running network.
